@@ -1,0 +1,15 @@
+[project]
+name = "license"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "explorer", email = "hsadkhk@gmail.com"},
+]
+dependencies = ["pycryptodome>=3.23.0", "pwntools>=4.15.0", "cryptography>=46.0.3", "protobuf>=6.33.2"]
+requires-python = "==3.14.*" # the python 3.14 support zstd 
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
